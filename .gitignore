@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Configuración local de herramientas (contiene rutas absolutas de esta máquina)
+.claude/

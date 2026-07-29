@@ -1,0 +1,4 @@
+# Documentación interna: no tiene por qué acabar publicada en el dominio.
+*.md
+.claude/
+.DS_Store

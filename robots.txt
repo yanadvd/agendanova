@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Cambia el dominio cuando conectes el tuyo en Vercel.
+Sitemap: https://agendanova.net/sitemap.xml
